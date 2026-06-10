@@ -1,0 +1,125 @@
+{
+  "rubric_id": "technical_solution_v2",
+  "document_type": "technical_solution",
+  "template_source": "<SKILL_ROOT>/skills/generate-technical-solution/references/technical-solution-template.md",
+  "template_usage": "reference_quality_topics_only; do_not_require_fixed_headings",
+  "score_scale": {
+    "min": 1,
+    "max": 5,
+    "anchors": {
+      "1": "基本缺失或只有零散提及",
+      "3": "基本可用，能支撑后续使用",
+      "5": "完整、准确、可直接使用"
+    }
+  },
+  "leaves": [
+    {
+      "path": "0.0",
+      "module": "decision_snapshot_and_goal",
+      "template_anchor": "goal_summary_decisions_risks",
+      "criteria": "是否清楚说明目标、推荐方案、范围、非目标、关键决策和主要风险",
+      "weight": 3,
+      "guidance": {
+        "1": "摘要很弱，只是在重复需求",
+        "3": "能看出方向，但关键决策或范围说明不够完整",
+        "5": "目标、推荐方案、范围、非目标、关键决策和风险都清楚"
+      }
+    },
+    {
+      "path": "0.1",
+      "module": "requirements_and_acceptance",
+      "template_anchor": "requirements_acceptance_mapping",
+      "criteria": "是否准确理解需求目标、业务动机、验收标准和需求到工程改造映射",
+      "weight": 3,
+      "guidance": {
+        "1": "需求理解偏离或只复述表面信息",
+        "3": "能抓住主需求，但验收标准或映射略粗",
+        "5": "需求目标、边界、验收标准和映射都讲得准确清楚"
+      }
+    },
+    {
+      "path": "1.0",
+      "module": "current_state_analysis",
+      "template_anchor": "current_state_code_context",
+      "criteria": "是否结合现有代码、接口、权限、数据和依赖做了真实现状分析",
+      "weight": 2,
+      "guidance": {
+        "1": "现状分析缺失或不可信",
+        "3": "有基础分析，但证据和细节不够",
+        "5": "现状分析贴合源码和工程事实"
+      }
+    },
+    {
+      "path": "2.0",
+      "module": "solution_design_and_tradeoffs",
+      "template_anchor": "solution_design_tradeoffs",
+      "criteria": "总体方案、接口/数据/权限/配置/异常设计和项目规范取舍是否清晰",
+      "weight": 3,
+      "guidance": {
+        "1": "总体方案模糊或跳步，缺少关键设计",
+        "3": "总体方向可用，但关键设计或取舍解释一般",
+        "5": "方案主线清晰，关键设计和取舍理由充分"
+      }
+    },
+    {
+      "path": "3.0",
+      "module": "implementation_steps",
+      "template_anchor": "implementation_plan_execution_order",
+      "criteria": "实施计划是否具体到文件或模块，并且执行顺序可直接落地",
+      "weight": 2,
+      "guidance": {
+        "1": "步骤过于抽象",
+        "3": "有步骤，但文件或顺序级别不够清楚",
+        "5": "文件级计划和执行顺序都清楚，能直接拆任务"
+      }
+    },
+    {
+      "path": "4.0",
+      "module": "compatibility_rollout_and_rollback",
+      "template_anchor": "compatibility_rollout_rollback",
+      "criteria": "是否识别兼容性、灰度、回滚、配置缺失和依赖失败的处理方式",
+      "weight": 2,
+      "guidance": {
+        "1": "兼容和回滚考虑很少",
+        "3": "有兼容和回滚思路，但还不够完整",
+        "5": "兼容、灰度、回滚和失败处理都清楚"
+      }
+    },
+    {
+      "path": "5.0",
+      "module": "test_and_acceptance",
+      "template_anchor": "testing_acceptance_regression",
+      "criteria": "是否给出足够的测试、验收和回归策略",
+      "weight": 2,
+      "guidance": {
+        "1": "测试方案缺失",
+        "3": "有测试思路，但不够完整",
+        "5": "测试和验收覆盖充分，能落地执行"
+      }
+    },
+    {
+      "path": "6.0",
+      "module": "assumptions_decisions_and_open_questions",
+      "template_anchor": "assumptions_decisions_open_questions",
+      "criteria": "是否明确区分假设、已确认决策和待确认问题，并且问题范围合理",
+      "weight": 3,
+      "guidance": {
+        "1": "假设、决策和待确认问题混在一起或基本没有",
+        "3": "有这些内容，但层次不够清楚",
+        "5": "假设、已确认决策和待确认问题分得很清楚"
+      }
+    },
+    {
+      "path": "7.0",
+      "module": "references_and_traceability",
+      "template_anchor": "references_traceability",
+      "criteria": "是否给出可追踪的输入依据、源码引用、配置、接口或数据依据",
+      "weight": 1,
+      "guidance": {
+        "1": "参考依据很弱",
+        "3": "能回溯，但还不够稳定",
+        "5": "参考依据稳定、准确、可追踪"
+      }
+    }
+  ]
+}
